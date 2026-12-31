@@ -1,4 +1,4 @@
-# Museo de los Viajes
+# Museo del Cuervo
 
 Museo 3D que se recorre desde el navegador. Cada viaje es una sala y cada foto, un cuadro.
 Un solo archivo HTML con Three.js, sin compilación.
